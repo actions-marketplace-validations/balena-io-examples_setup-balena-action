@@ -1,4 +1,602 @@
 - commits:
+    - subject: Update dependency balena-io/balena-cli to v25.3.3
+      hash: 424ed19e1cfd5439e468a100227523220e8b7f1c
+      body: |
+        Update balena-io/balena-cli from 25.3.2 to 25.3.3
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.1.46
+  title: ""
+  date: 2026-12-08T11:44:10.348Z
+- commits:
+    - subject: Update dependency balena-io/balena-cli to v25.3.2
+      hash: f71f1a03fadb3f2704987920baf297a5d8f80d72
+      body: |
+        Update balena-io/balena-cli from 25.3.1 to 25.3.2
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.1.45
+  title: ""
+  date: 2026-12-03T22:46:52.333Z
+- commits:
+    - subject: Update dependency balena-io/balena-cli to v25.3.1
+      hash: ef95e669f9c408d9daef99bc0834ecb3021cd53e
+      body: |
+        Update balena-io/balena-cli from 25.3.0 to 25.3.1
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.1.44
+  title: ""
+  date: 2026-12-01T15:46:43.512Z
+- commits:
+    - subject: Update dependency balena-io/balena-cli to v25.3.0
+      hash: d4030d89faa04d7dfb07ccaa8dd85a2acbd40dfb
+      body: |
+        Update balena-io/balena-cli from 25.2.46 to 25.3.0
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.1.43
+  title: ""
+  date: 2026-12-01T09:47:25.960Z
+- commits:
+    - subject: Update dependency balena-io/balena-cli to v25.2.46
+      hash: 423f903e347cc233ef66f81d1b04dd71ac4cf742
+      body: |
+        Update balena-io/balena-cli from 25.2.45 to 25.2.46
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.1.42
+  title: ""
+  date: 2026-11-30T14:37:59.196Z
+- commits:
+    - subject: Update dependency balena-io/balena-cli to v25.2.45
+      hash: 51ee94c25651c2830ab1b29a754b967a1e5f7c00
+      body: |
+        Update balena-io/balena-cli from 25.2.44 to 25.2.45
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.1.41
+  title: ""
+  date: 2026-11-27T20:38:55.437Z
+- commits:
+    - subject: Update dependency balena-io/balena-cli to v25.2.44
+      hash: 6162e14d38a59aad978897a1f620065e9b2ba5d2
+      body: |
+        Update balena-io/balena-cli from 25.2.43 to 25.2.44
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.1.40
+  title: ""
+  date: 2026-11-24T19:38:33.035Z
+- commits:
+    - subject: Update dependency balena-io/balena-cli to v25.2.43
+      hash: 0d94228582c8fcf1dd92f20f9bd8171173c033f1
+      body: |
+        Update balena-io/balena-cli from 25.2.42 to 25.2.43
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.1.39
+  title: ""
+  date: 2026-11-24T17:40:13.147Z
+- commits:
+    - subject: Update dependency balena-io/balena-cli to v25.2.42
+      hash: 33881bc418eb20ce5667ee2a740b32dc9ae29579
+      body: |
+        Update balena-io/balena-cli from 25.2.41 to 25.2.42
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.1.38
+  title: ""
+  date: 2026-11-24T16:38:11.847Z
+- commits:
+    - subject: Update dependency balena-io/balena-cli to v25.2.41
+      hash: 0fbe37071fc7259a038c9ec021a903f69f8eb5a2
+      body: |
+        Update balena-io/balena-cli from 25.2.40 to 25.2.41
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.1.37
+  title: ""
+  date: 2026-11-24T01:39:18.335Z
+- commits:
+    - subject: Update dependency balena-io/balena-cli to v25.2.40
+      hash: d47794f07a4bcfa5b46e70b16e03269ca2e330db
+      body: |
+        Update balena-io/balena-cli from 25.2.39 to 25.2.40
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.1.36
+  title: ""
+  date: 2026-11-24T00:48:04.793Z
+- commits:
+    - subject: Update dependency balena-io/balena-cli to v25.2.39
+      hash: 8aa4b1863d0c8f1dc9b193d2499ee1fda065b242
+      body: |
+        Update balena-io/balena-cli from 25.2.38 to 25.2.39
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.1.35
+  title: ""
+  date: 2026-11-23T21:38:24.941Z
+- commits:
+    - subject: Update dependency balena-io/balena-cli to v25.2.38
+      hash: b2716560f614017d0d978af0ef98b9997a5bd07e
+      body: |
+        Update balena-io/balena-cli from 25.2.37 to 25.2.38
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.1.34
+  title: ""
+  date: 2026-11-23T18:38:42.062Z
+- commits:
+    - subject: Update dependency balena-io/balena-cli to v25.2.37
+      hash: 5ee4336d6caff3a9556e834eba1d36a66801dba2
+      body: |
+        Update balena-io/balena-cli from 25.2.36 to 25.2.37
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.1.33
+  title: ""
+  date: 2026-11-23T17:38:31.855Z
+- commits:
+    - subject: Update dependency balena-io/balena-cli to v25.2.36
+      hash: 380dbd94b92ff76db08d7f49f886c779a9e40ba3
+      body: |
+        Update balena-io/balena-cli from 25.2.35 to 25.2.36
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.1.32
+  title: ""
+  date: 2026-11-23T16:38:45.557Z
+- commits:
+    - subject: Update dependency balena-io/balena-cli to v25.2.35
+      hash: 70ee1db89c5376f46bcf9ce3af75ee02c8a4f0f6
+      body: |
+        Update balena-io/balena-cli from 25.2.34 to 25.2.35
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.1.31
+  title: ""
+  date: 2026-11-20T21:38:19.642Z
+- commits:
+    - subject: Update dependency balena-io/balena-cli to v25.2.34
+      hash: dc49f04ff085d7c07a09e274d581883dda0cff7c
+      body: |
+        Update balena-io/balena-cli from 25.2.33 to 25.2.34
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.1.30
+  title: ""
+  date: 2026-11-20T16:39:26.479Z
+- commits:
+    - subject: Update dependency balena-io/balena-cli to v25.2.33
+      hash: 941277983c43c51ec56db51afc21da92729a615d
+      body: |
+        Update balena-io/balena-cli from 25.2.32 to 25.2.33
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.1.29
+  title: ""
+  date: 2026-11-20T14:38:45.757Z
+- commits:
+    - subject: Update dependency balena-io/balena-cli to v25.2.32
+      hash: f54e90042d5e02093126aaed72c19abc4ca43c8d
+      body: |
+        Update balena-io/balena-cli from 25.2.31 to 25.2.32
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.1.28
+  title: ""
+  date: 2026-11-20T02:38:37.038Z
+- commits:
+    - subject: Update dependency balena-io/balena-cli to v25.2.31
+      hash: e3ffe2edd79ed9204dbb61b9a5bec99a0a886d44
+      body: |
+        Update balena-io/balena-cli from 25.2.30 to 25.2.31
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.1.27
+  title: ""
+  date: 2026-11-19T21:38:24.906Z
+- commits:
+    - subject: Update dependency balena-io/balena-cli to v25.2.30
+      hash: 0d33aaedac419c4c34f88ec2d09323e4c12076cf
+      body: |
+        Update balena-io/balena-cli from 25.2.29 to 25.2.30
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.1.26
+  title: ""
+  date: 2026-11-19T16:39:01.243Z
+- commits:
+    - subject: Update dependency balena-io/balena-cli to v25.2.29
+      hash: e154018d52c072aa33cbd630af4719fb6e3c5081
+      body: |
+        Update balena-io/balena-cli from 25.2.28 to 25.2.29
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.1.25
+  title: ""
+  date: 2026-11-19T14:39:45.858Z
+- commits:
+    - subject: Update dependency balena-io/balena-cli to v25.2.28
+      hash: c08ed73befb85ed7282c0085cbdad8f001c7ac49
+      body: |
+        Update balena-io/balena-cli from 25.2.27 to 25.2.28
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.1.24
+  title: ""
+  date: 2026-11-19T01:39:43.992Z
+- commits:
+    - subject: Update dependency balena-io/balena-cli to v25.2.27
+      hash: af132e8de59477202f518a792b293e65c1d0a15c
+      body: |
+        Update balena-io/balena-cli from 25.2.26 to 25.2.27
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.1.23
+  title: ""
+  date: 2026-11-18T22:38:24.602Z
+- commits:
+    - subject: Update dependency balena-io/balena-cli to v25.2.26
+      hash: 633612455d1c384c0d976e17a60eb850d531b61f
+      body: |
+        Update balena-io/balena-cli from 25.2.25 to 25.2.26
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.1.22
+  title: ""
+  date: 2026-11-18T17:54:13.132Z
+- commits:
+    - subject: Update dependency balena-io/balena-cli to v25.2.25
+      hash: bb9b6e2d175716ec59a62165340545bd6b8f2fd8
+      body: |
+        Update balena-io/balena-cli from 25.2.24 to 25.2.25
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.1.21
+  title: ""
+  date: 2026-11-18T15:39:02.142Z
+- commits:
+    - subject: Update dependency balena-io/balena-cli to v25.2.24
+      hash: b7065f0a5ba607eeaac60392d359dbed2cdf39dc
+      body: |
+        Update balena-io/balena-cli from 25.2.23 to 25.2.24
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.1.20
+  title: ""
+  date: 2026-11-18T01:39:10.395Z
+- commits:
+    - subject: Update dependency balena-io/balena-cli to v25.2.23
+      hash: 59be19c12de011843402df59621db5e533e5c614
+      body: |
+        Update balena-io/balena-cli from 25.2.22 to 25.2.23
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.1.19
+  title: ""
+  date: 2026-11-17T23:38:09.274Z
+- commits:
+    - subject: Update dependency balena-io/balena-cli to v25.2.22
+      hash: 2e5ce4a795234caa928c3677430ddb6a6bde618b
+      body: |
+        Update balena-io/balena-cli from 25.2.21 to 25.2.22
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.1.18
+  title: ""
+  date: 2026-11-17T21:38:56.150Z
+- commits:
+    - subject: Update dependency balena-io/balena-cli to v25.2.21
+      hash: 4675a03d241365469e132e819f80cba1a3b3d0e3
+      body: |
+        Update balena-io/balena-cli from 25.2.20 to 25.2.21
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.1.17
+  title: ""
+  date: 2026-11-17T15:39:20.671Z
+- commits:
+    - subject: Update dependency balena-io/balena-cli to v25.2.20
+      hash: 6056c09e23075a3fdb2bc179858da8e44642a267
+      body: |
+        Update balena-io/balena-cli from 25.2.19 to 25.2.20
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.1.16
+  title: ""
+  date: 2026-11-17T00:52:26.955Z
+- commits:
+    - subject: Update dependency balena-io/balena-cli to v25.2.19
+      hash: d43ec353587099c30ec4d1b05bc65b63b33922f9
+      body: |
+        Update balena-io/balena-cli from 25.2.18 to 25.2.19
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.1.15
+  title: ""
+  date: 2026-11-16T21:39:06.541Z
+- commits:
+    - subject: Update dependency balena-io/balena-cli to v25.2.18
+      hash: 84c2a0a7a6760314cb6bd6a634b25f5b0723e28c
+      body: |
+        Update balena-io/balena-cli from 25.2.17 to 25.2.18
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.1.14
+  title: ""
+  date: 2026-11-16T17:39:02.698Z
+- commits:
+    - subject: Update dependency balena-io/balena-cli to v25.2.17
+      hash: a213fccd19a637ac03d5c913a3cd343c3f7999b2
+      body: |
+        Update balena-io/balena-cli from 25.2.16 to 25.2.17
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.1.13
+  title: ""
+  date: 2026-11-16T15:46:22.346Z
+- commits:
+    - subject: Update dependency balena-io/balena-cli to v25.2.16
+      hash: 27ec6686eb90e9774f73650ff8fe479d01fe0943
+      body: |
+        Update balena-io/balena-cli from 25.2.15 to 25.2.16
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.1.12
+  title: ""
+  date: 2026-11-16T13:56:51.892Z
+- commits:
+    - subject: Update dependency balena-io/balena-cli to v25.2.15
+      hash: d67250484ba24e7c77b578e74eede89a1705317b
+      body: |
+        Update balena-io/balena-cli from 25.2.14 to 25.2.15
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.1.11
+  title: ""
+  date: 2026-11-13T23:38:28.021Z
+- commits:
+    - subject: Update dependency balena-io/balena-cli to v25.2.14
+      hash: 479b71a926669e9bccb2be41424b1bd2a00e34d3
+      body: |
+        Update balena-io/balena-cli from 25.2.13 to 25.2.14
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.1.10
+  title: ""
+  date: 2026-11-13T16:38:09.762Z
+- commits:
+    - subject: Update dependency balena-io/balena-cli to v25.2.13
+      hash: f8a6d45a2ab76417f258ce752d66c118d61ef0b7
+      body: |
+        Update balena-io/balena-cli from 25.2.12 to 25.2.13
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.1.9
+  title: ""
+  date: 2026-11-12T22:39:03.238Z
+- commits:
+    - subject: Update dependency balena-io/balena-cli to v25.2.12
+      hash: ea0e50021d534debafd875a9e2f2199d32935afc
+      body: |
+        Update balena-io/balena-cli from 25.2.11 to 25.2.12
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.1.8
+  title: ""
+  date: 2026-11-12T17:38:30.654Z
+- commits:
+    - subject: Update dependency balena-io/balena-cli to v25.2.11
+      hash: 49df5dcc14ac2a63d958d2385bdb76708453f2d9
+      body: |
+        Update balena-io/balena-cli from 25.2.9 to 25.2.11
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.1.7
+  title: ""
+  date: 2026-11-09T20:38:28.300Z
+- commits:
+    - subject: Update dependency balena-io/balena-cli to v25.2.9
+      hash: f25daf581e377b60961274b24c2fd9a93a99fc60
+      body: |
+        Update balena-io/balena-cli from 25.2.8 to 25.2.9
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.1.6
+  title: ""
+  date: 2026-11-03T00:50:19.191Z
+- commits:
+    - subject: Update dependency balena-io/balena-cli to v25.2.8
+      hash: 6969f6cb32b813c2fd1f7129985f919d2c20e947
+      body: |
+        Update balena-io/balena-cli from 25.2.7 to 25.2.8
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.1.5
+  title: ""
+  date: 2026-11-02T23:37:28.593Z
+- commits:
+    - subject: Update actions/cache action to v6
+      hash: 8bbfeffb537fb346fba3c8c01306e4e49061e0f9
+      body: |
+        Update actions/cache from 5.1.0 to 6.1.0
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.1.4
+  title: ""
+  date: 2026-10-21T23:40:23.470Z
+- commits:
+    - subject: Update dependency flowzonify to v0.4.21
+      hash: a8910875a9b46f96098e715f6066b3b859aded7d
+      body: |
+        Update flowzonify from 0.0.0 to 0.4.21
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.1.3
+  title: ""
+  date: 2026-10-21T22:42:12.382Z
+- commits:
+    - subject: Update actions/cache digest to caa2961
+      hash: 38b97011619d874a6d83b6dfa80c864637aa4267
+      body: |
+        Update actions/cache
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.1.2
+  title: ""
+  date: 2026-10-21T21:43:27.535Z
+- commits:
+    - subject: Update dependency balena-io/balena-cli to v25
+      hash: 5732e04b3a22e76a05bfb9cd52b6eebf84460479
+      body: |
+        Update balena-io/balena-cli from 23.2.32 to 25.2.7
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.1.1
+  title: ""
+  date: 2026-10-21T20:47:41.958Z
+- commits:
     - subject: Support installing the balena CLI from a release channel
       hash: 238a82438b92161a2240c37956bf81d5050f19f6
       body: >
